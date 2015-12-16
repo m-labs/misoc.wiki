@@ -1,7 +1,7 @@
 # Target maintainers
 
 ### de0nano.py
-* Maintainer:
+* Maintainer: *Please adopt*
 * Last tested (date+commit ID):
 * Last tested by:
 
@@ -11,26 +11,26 @@
 * Last tested by:
 
 ### mlabs_video.py
-* Maintainer:
+* Maintainer: *Please adopt*
 * Last tested (date+commit ID):
 * Last tested by:
 
 ### mimasv2.py
-* Maintainer:
+* Maintainer: *Please adopt*
 * Last tested (date+commit ID):
 * Last tested by:
 
 ### papilio_pro.py
-* Maintainer:
+* Maintainer: *Please adopt*
 * Last tested (date+commit ID):
 * Last tested by:
 
 ### minispartan6.py
-* Maintainer:
+* Maintainer: *Please adopt*
 * Last tested (date+commit ID):
 * Last tested by:
 
 ### pipistrello.py
-* Maintainer:
+* Maintainer: M-Labs
 * Last tested (date+commit ID):
 * Last tested by:
