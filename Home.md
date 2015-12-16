@@ -1,9 +1,9 @@
 # Target maintainers
 
 de0nano.py
-Maintainer:
-Last tested (date+commit ID):
-Last tested by:
+* Maintainer:
+* Last tested (date+commit ID):
+* Last tested by:
 
 kc705.py
 Maintainer: M-Labs
